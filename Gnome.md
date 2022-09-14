@@ -1,4 +1,3 @@
-# Gnome
 ## Setup
 1. Install this plugin - [will/bgwinch.nvim](https://github.com/will/bgwinch.nvim)
 2. Make sure that your Neovim theme changes back & forth (light/dark) when you run (in Neovim) ```:set background=light``` (or dark).  I use TokyoNight, and that works.
